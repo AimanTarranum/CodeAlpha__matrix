@@ -1,4 +1,4 @@
-Matrix Operations of 2D array:
-Addition
-Multiplication
-Transpose
+Matrix Operations of 2D array:<br>
+Addition<br>
+Multiplication<br>
+Transpose<br>
